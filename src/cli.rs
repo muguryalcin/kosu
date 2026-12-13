@@ -296,7 +296,7 @@ kosu json days [--from D] [--to D] [--series]
                          load_4wk: aerobic_low, aerobic_high, anaerobic, each a load and
                          Garmin's target range; vo2max
   heart_rate, stress, breathing: mean, min, max of the day's readings
-  garmin                 every number in Garmin's daily summary and sleep answer, keyed by a
+  garmin                 the top-level numbers in Garmin's daily summary and sleep answer, keyed by a
                          readable form of Garmin's name ('Sleep: ...' for sleep, 'Sleep score: ...'
                          for its sub-scores), in Garmin's units: seconds, meters, kcal, percent
   series (--series)      per 5 minutes from local midnight (slot_minutes: 5), 288 values, null for no reading:
@@ -308,7 +308,7 @@ kosu json activities [--from D] [--to D] [--series]
   ascent_m, load (Garmin's training load), vo2max, training_effect {aerobic, anaerobic} (0..5),
   cadence_spm, stride_cm, kcal, temperature_c [min, max], hr_zones [{from_bpm, secs}],
   laps [{secs, meters, avg_hr, cadence_spm}]
-  garmin                 every number in Garmin's entry for the activity (IDs and positions left out),
+  garmin                 the top-level numbers in Garmin's entry for the activity (IDs and positions left out),
                          keyed by a readable form of Garmin's name, in Garmin's units (speed in m/s)
   track (--series)       samples over the activity (evenly_spaced: true): hr, speed_cm_s, elevation_m,
                          cadence_spm, route_lat_lon ([latitude, longitude] in degrees; empty

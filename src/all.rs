@@ -19,7 +19,7 @@ pub(crate) fn screen(d: &Dash) -> El {
         .gap(28.0)
         .child(
             col().gap(2.0).child(text(format!("All data for {}", theme::long_date(today))).font(TITLE).color(theme::text())).child(
-                text("every number Garmin sent, by its own name · Esc goes back · `kosu json days --from D --to D` prints them too")
+                text("the top-level numbers in Garmin's daily summary, sleep answer and activity entries · Esc goes back · `kosu json days --from D --to D` prints them too")
                     .font(SMALL)
                     .color(theme::text_3()),
             ),

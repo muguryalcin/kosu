@@ -11,7 +11,7 @@ The screenshots show made-up demo data (`kosu --scene demo`), not a real person.
 - **Trends.** Sleep, resting heart rate, Body Battery at wake, stress, 7-day training load, steps, calories (resting and active stacked) and VO₂ max over 3 months, a year or everything. HRV shows when your watch records it. Each row has the selected day's value and its change from the 4 weeks before, in green or red when the change is good or bad news. Click a day to open it.
 - **Training.** Garmin's training status, 7-day load against your optimal range, and 4-week load by kind (low aerobic, high aerobic, anaerobic) against its targets.
 - **Week.** The selected week's activities. Click one for training effect, cadence, stride, calories, temperature, the route coloured by speed, time in each heart-rate zone, laps, and heart rate, speed, cadence and elevation over the activity. The route is drawn from the watch's GPS points with no map underneath, so nothing leaves your machine.
-- **All data.** The button in the header swaps the charts for a list of every number Garmin sent for the day, the night and each activity, under Garmin's own names. It holds about 90 numbers a day, including the ones no chart shows, such as minimum heart rate, sedentary time and the sleep sub-scores. IDs, timestamps and GPS positions are left out.
+- **All data.** The button in the header swaps the charts for a list of the top-level numbers in Garmin's daily summary, sleep answer and activity entries, under Garmin's own names. That is about 90 numbers a day, including the ones no chart shows, such as minimum heart rate, sedentary time and the sleep sub-scores. IDs, timestamps and GPS positions are left out.
 
 ![An open activity with its route coloured by speed, heart-rate zones, laps and charts](docs/activity.png)
 
@@ -50,7 +50,7 @@ kosu json activities --from 2026-12-01 --series  # plus heart rate, speed, caden
 kosu json insights --to 2026-12-12               # every check as of that day, with group sizes, means and t
 ```
 
-Times are local, as `YYYY-MM-DDTHH:MM`. Missing readings are `null`. Each day and activity also has a `garmin` object with every number Garmin sent, the same list the All data screen shows. The raw Garmin responses stay in `data/raw/<kind>/<date>.json` for anything the packed data leaves out.
+Times are local, as `YYYY-MM-DDTHH:MM`. Missing readings are `null`. Each day and activity also has a `garmin` object with the same numbers, the list the All data screen shows. The raw Garmin responses stay in `data/raw/<kind>/<date>.json` for anything the packed data leaves out.
 
 ## How it fits together
 

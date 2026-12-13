@@ -444,11 +444,12 @@ fn times(n: usize) -> String {
 
 /// Calories burned: resting (BMR) and active, as one bar.
 fn calories(t: &crate::model::Totals) -> Option<El> {
-    let (rest, active) = (t.resting_kcal?, t.active_kcal?);
+    let n = |v: u16| theme::thousands(f32::from(v));
+    let active = t.active_kcal?;
+    let Some(rest) = t.resting_kcal else { return Some(cell("Active calories", format!("{} kcal", n(active)), None)) };
     let total = t.total_kcal.unwrap_or(rest + active);
     let c = theme::metric(Metric::Calories);
     let (segments, at) = crate::chart::stacked([(f32::from(rest), c.alpha(0.3)), (f32::from(active), c)]);
-    let n = |v: u16| theme::thousands(f32::from(v));
     Some(
         col()
             .w(240.0)

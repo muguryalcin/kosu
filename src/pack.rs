@@ -491,8 +491,8 @@ impl Fields {
 
 /// Whether a Garmin key is a measurement, not an ID, a version, a timestamp or a position.
 fn kept(key: &str) -> bool {
-    let drop = key == "id" || key.ends_with("Id") || key.ends_with("PK") || key.ends_with("Pk");
-    !drop && !["Version", "Timestamp", "Latitude", "Longitude"].iter().any(|w| key.contains(w))
+    let k = key.to_lowercase();
+    !(k.ends_with("id") || k.ends_with("pk") || ["version", "timestamp", "latitude", "longitude"].iter().any(|w| k.contains(w)))
 }
 
 /// `averageSpO2HRSleep` as `Average SpO2 HR sleep`: words split at case changes, acronyms kept.
@@ -533,12 +533,12 @@ fn unit_of(key: &str) -> Unit {
         Unit::Millis
     } else if has(&["seconds", "duration", "split", "timeinzone"]) {
         Unit::Seconds
+    } else if has(&["heartrate"]) || key.contains("HR") {
+        Unit::Bpm
     } else if has(&["percent", "spo2"]) {
         Unit::Percent
     } else if has(&["calories"]) {
         Unit::Kcal
-    } else if has(&["heartrate"]) || key.ends_with("HR") {
-        Unit::Bpm
     } else if has(&["speed"]) {
         Unit::MetersPerSecond
     } else if has(&["stridelength"]) {
@@ -1302,13 +1302,14 @@ mod tests {
         let v = serde_json::json!({
             "averageSpO2HRSleep": 58, "remSleepSeconds": 5880, "activityId": 7, "userProfilePK": 9,
             "startLatitude": 45.1, "endLongitude": 7.2, "sleepVersion": 2, "beginTimestamp": 1, "name": "x",
+            "userID": 3, "latitude": 45.1, "longitude": 7.2, "timestamp": 1,
         });
         let mut fields = Fields::default();
         let taken = fields.take("", &v);
         let names: Vec<&str> = fields.list.iter().map(|f| f.name.as_str()).collect();
         assert_eq!(names, ["Average SpO2 HR sleep", "REM sleep seconds"]);
         assert_eq!(taken, [(0, 58.0), (1, 5880.0)]);
-        assert_eq!(fields.list.iter().map(|f| f.unit).collect::<Vec<_>>(), [Unit::Percent, Unit::Seconds]);
+        assert_eq!(fields.list.iter().map(|f| f.unit).collect::<Vec<_>>(), [Unit::Bpm, Unit::Seconds]);
     }
 
     #[test]
