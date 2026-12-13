@@ -1,0 +1,11 @@
+avoid-breaking-exported-api = false
+max-fn-params-bools = 1
+too-many-lines-threshold = 80
+excessive-nesting-threshold = 4
+allow-unwrap-in-tests = true
+allow-expect-in-tests = true
+allow-panic-in-tests = true
+allow-indexing-slicing-in-tests = true
+disallowed-methods = [
+  { path = "core::result::Result::unwrap_or_default", reason = "swallows the error; handle or propagate it" },
+]

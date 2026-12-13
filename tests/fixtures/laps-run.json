@@ -1,0 +1,34 @@
+{
+ "lapDTOs": [
+  {
+   "startTimeGMT": "2025-03-04T17:10:00.0",
+   "distance": 1000.0,
+   "duration": 312.6,
+   "movingDuration": 311.0,
+   "elevationGain": 4.0,
+   "elevationLoss": 3.0,
+   "averageSpeed": 3.2,
+   "calories": 72.0,
+   "averageHR": 151.0,
+   "maxHR": 160.0,
+   "averageRunCadence": 171.4,
+   "strideLength": 112.0,
+   "lapIndex": 1
+  },
+  {
+   "startTimeGMT": "2025-03-04T17:15:13.0",
+   "distance": 1000.0,
+   "duration": 298.2,
+   "movingDuration": 298.2,
+   "elevationGain": 2.0,
+   "elevationLoss": 5.0,
+   "averageSpeed": 3.35,
+   "calories": 75.0,
+   "averageHR": 158.0,
+   "maxHR": 166.0,
+   "averageRunCadence": 174.7,
+   "strideLength": 115.0,
+   "lapIndex": 2
+  }
+ ]
+}

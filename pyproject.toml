@@ -1,0 +1,19 @@
+# Lint and type settings for sync.py, the one Python file (run: uvx ruff check && uvx basedpyright).
+[tool.ruff]
+target-version = "py312"
+
+[tool.ruff.lint]
+select = [
+  "F", "E4", "E7", "E9",                       # defaults: unused names, bare except
+  "B", "BLE", "S110", "S112", "TRY",           # swallowed or blind exceptions
+  "FBT", "ARG", "ERA", "T10", "FIX",           # flag arguments, unused args, dead code, leftovers
+  "ANN", "PGH", "RUF100", "UP",                # annotations, blanket ignores, modern syntax
+  "C901", "PLR0911", "PLR0912", "PLR0913", "PLR0915",  # size and complexity
+]
+ignore = ["TRY003"]
+
+[tool.basedpyright]
+typeCheckingMode = "recommended"
+failOnWarnings = true
+enableTypeIgnoreComments = false
+reportUnusedCallResult = false

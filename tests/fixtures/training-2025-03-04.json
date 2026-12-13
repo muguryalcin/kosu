@@ -1,0 +1,42 @@
+{
+ "mostRecentVO2Max": {
+  "generic": {
+   "calendarDate": "2025-03-04",
+   "vo2MaxPreciseValue": 47.3,
+   "vo2MaxValue": 47.0
+  },
+  "cycling": null
+ },
+ "mostRecentTrainingLoadBalance": {
+  "metricsTrainingLoadBalanceDTOMap": {
+   "1": {
+    "calendarDate": "2025-03-04",
+    "monthlyLoadAerobicLow": 312.4,
+    "monthlyLoadAerobicHigh": 188.0,
+    "monthlyLoadAnaerobic": 42.6,
+    "monthlyLoadAerobicLowTargetMin": 250,
+    "monthlyLoadAerobicLowTargetMax": 520,
+    "monthlyLoadAerobicHighTargetMin": 180,
+    "monthlyLoadAerobicHighTargetMax": 400,
+    "monthlyLoadAnaerobicTargetMin": 60,
+    "monthlyLoadAnaerobicTargetMax": 210,
+    "trainingBalanceFeedbackPhrase": "ANAEROBIC_SHORTAGE",
+    "primaryTrainingDevice": false
+   }
+  }
+ },
+ "mostRecentTrainingStatus": {
+  "latestTrainingStatusData": {
+   "1": {
+    "calendarDate": "2025-03-04",
+    "weeklyTrainingLoad": 395,
+    "trainingStatus": 7,
+    "loadTunnelMin": 280,
+    "loadTunnelMax": 610,
+    "trainingStatusFeedbackPhrase": "PRODUCTIVE_2",
+    "trainingPaused": false,
+    "primaryTrainingDevice": false
+   }
+  }
+ }
+}

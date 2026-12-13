@@ -1,0 +1,54 @@
+{
+ "_note": "HAND-BUILT, UNVERIFIED: no real response with sleepLevels was available. Shape and the activityLevel mapping (0 deep, 1 light, 2 REM, 3 awake) come from third-party code.",
+ "dailySleepDTO": {
+  "calendarDate": "2025-07-07",
+  "sleepTimeSeconds": 24180,
+  "sleepStartTimestampGMT": 1751863648000,
+  "sleepEndTimestampGMT": 1751888248000,
+  "sleepStartTimestampLocal": 1751842048000,
+  "sleepEndTimestampLocal": 1751866648000,
+  "deepSleepSeconds": 5280,
+  "lightSleepSeconds": 13440,
+  "remSleepSeconds": 5460,
+  "awakeSleepSeconds": 420,
+  "averageRespirationValue": 13.0,
+  "sleepScores": {
+   "overall": {
+    "value": 83,
+    "qualifierKey": "GOOD"
+   }
+  }
+ },
+ "sleepLevels": [
+  {
+   "startGMT": "2025-07-07T04:47:28.0",
+   "endGMT": "2025-07-07T05:00:28.0",
+   "activityLevel": 1
+  },
+  {
+   "startGMT": "2025-07-07T05:00:28.0",
+   "endGMT": "2025-07-07T05:40:28.0",
+   "activityLevel": 0
+  },
+  {
+   "startGMT": "2025-07-07T05:40:28.0",
+   "endGMT": "2025-07-07T06:10:28.0",
+   "activityLevel": 0.0
+  },
+  {
+   "startGMT": "2025-07-07T06:10:28.0",
+   "endGMT": "2025-07-07T06:30:28.0",
+   "activityLevel": 2
+  },
+  {
+   "startGMT": "2025-07-07T06:30:28.0",
+   "endGMT": "2025-07-07T06:35:28.0",
+   "activityLevel": 3
+  },
+  {
+   "startGMT": "2025-07-07T06:35:28.0",
+   "endGMT": "2025-07-07T07:00:28.0",
+   "activityLevel": 1.0
+  }
+ ]
+}

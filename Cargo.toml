@@ -1,0 +1,57 @@
+[package]
+name = "kosu"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+postcard = { version = "1", default-features = false, features = ["use-std"] }
+rune = { git = "https://github.com/anomalyco/rune", rev = "22445327ae9442eab686aac7df4db9ac9d7ccf3b", default-features = false, features = ["accessibility", "embedded-fonts"] }
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+wasm-bindgen = "0.2"
+wasm-bindgen-futures = "0.4"
+js-sys = "0.3"
+web-sys = { version = "0.3", features = ["Response", "Window"] }
+
+# Cargo does not inherit [patch.crates-io] from dependencies; keep these on the same URL and rev as rune.
+[patch.crates-io]
+winit = { git = "https://github.com/anomalyco/rune", rev = "22445327ae9442eab686aac7df4db9ac9d7ccf3b" }
+parley_engine = { git = "https://github.com/anomalyco/rune", rev = "22445327ae9442eab686aac7df4db9ac9d7ccf3b" }
+wgpu-hal = { git = "https://github.com/anomalyco/rune", rev = "22445327ae9442eab686aac7df4db9ac9d7ccf3b" }
+naga = { git = "https://github.com/anomalyco/rune", rev = "22445327ae9442eab686aac7df4db9ac9d7ccf3b" }
+
+# Lints aimed at the usual failure modes of generated code. clippy.toml holds the thresholds.
+[lints.rust]
+unsafe_code = "forbid"
+unreachable_pub = "warn"           # with private modules, unused speculative items surface
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+unwrap_used = "deny"               # panics in place of error handling
+expect_used = "deny"
+panic = "deny"
+todo = "deny"
+unimplemented = "deny"
+indexing_slicing = "warn"          # v[i] panics; prefer get() or iterators
+string_slice = "warn"
+let_underscore_must_use = "deny"   # errors swallowed
+unused_result_ok = "deny"
+map_err_ignore = "warn"
+as_underscore = "deny"             # `as _` hides the target type
+wildcard_enum_match_arm = "warn"   # `_ =>` hides new variants
+clone_on_ref_ptr = "warn"
+redundant_clone = "warn"
+allow_attributes = "deny"          # use #[expect], which warns once stale
+allow_attributes_without_reason = "deny"
+dbg_macro = "deny"
+missing_errors_doc = "allow"       # an app, not a library
+missing_panics_doc = "allow"
+must_use_candidate = "allow"
+unreadable_literal = "allow"       # hex colours read as six digits
+many_single_char_names = "allow"   # chart maths reads better as x, y, w, h

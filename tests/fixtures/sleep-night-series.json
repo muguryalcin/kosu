@@ -1,0 +1,145 @@
+{
+ "dailySleepDTO": {
+  "calendarDate": "2025-03-04",
+  "sleepTimeSeconds": 27300,
+  "napTimeSeconds": 0,
+  "sleepStartTimestampGMT": 1741044120000,
+  "sleepEndTimestampGMT": 1741070580000,
+  "sleepStartTimestampLocal": 1741047720000,
+  "sleepEndTimestampLocal": 1741074180000,
+  "unmeasurableSleepSeconds": 0,
+  "deepSleepSeconds": 3300,
+  "lightSleepSeconds": 18600,
+  "remSleepSeconds": 5400,
+  "awakeSleepSeconds": 960,
+  "deviceRemCapable": true,
+  "averageSpO2Value": 95.0,
+  "lowestSpO2Value": 90,
+  "highestSpO2Value": 99,
+  "averageRespirationValue": 13.5,
+  "lowestRespirationValue": 10.0,
+  "highestRespirationValue": 17.0,
+  "awakeCount": 2,
+  "avgSleepStress": 18.0,
+  "sleepScoreFeedback": "INVENTED",
+  "sleepScores": {
+   "overall": {
+    "value": 74,
+    "qualifierKey": "FAIR"
+   },
+   "deepPercentage": {
+    "value": 12,
+    "optimalStart": 16.0,
+    "optimalEnd": 33.0
+   },
+   "lightPercentage": {
+    "value": 69,
+    "optimalStart": 30.0,
+    "optimalEnd": 64.0
+   },
+   "remPercentage": {
+    "value": 19,
+    "optimalStart": 21.0,
+    "optimalEnd": 31.0
+   }
+  },
+  "sleepVersion": 2
+ },
+ "sleepLevels": [
+  {
+   "startGMT": "2025-03-03T23:22:00.0",
+   "endGMT": "2025-03-03T23:30:00.0",
+   "activityLevel": 1.0
+  },
+  {
+   "startGMT": "2025-03-03T23:30:00.0",
+   "endGMT": "2025-03-04T00:25:00.0",
+   "activityLevel": 0.0
+  },
+  {
+   "startGMT": "2025-03-04T00:25:00.0",
+   "endGMT": "2025-03-04T01:10:00.0",
+   "activityLevel": 1.0
+  }
+ ],
+ "sleepMovement": [
+  {
+   "startGMT": "2025-03-03T23:17:00.0",
+   "endGMT": "2025-03-03T23:18:00.0",
+   "activityLevel": 1.5
+  },
+  {
+   "startGMT": "2025-03-03T23:18:00.0",
+   "endGMT": "2025-03-03T23:19:00.0",
+   "activityLevel": 1.2
+  },
+  {
+   "startGMT": "2025-03-03T23:22:00.0",
+   "endGMT": "2025-03-03T23:23:00.0",
+   "activityLevel": 0.75
+  },
+  {
+   "startGMT": "2025-03-03T23:23:00.0",
+   "endGMT": "2025-03-03T23:24:00.0",
+   "activityLevel": 0.45
+  },
+  {
+   "startGMT": "2025-03-03T23:24:00.0",
+   "endGMT": "2025-03-03T23:25:00.0",
+   "activityLevel": 0.3
+  },
+  {
+   "startGMT": "2025-03-03T23:25:00.0",
+   "endGMT": "2025-03-03T23:26:00.0",
+   "activityLevel": 0.1
+  },
+  {
+   "startGMT": "2025-03-03T23:26:00.0",
+   "endGMT": "2025-03-03T23:27:00.0",
+   "activityLevel": 0.15
+  }
+ ],
+ "sleepRestlessMoments": [
+  {
+   "value": 1,
+   "startGMT": 1741045260000
+  },
+  {
+   "value": 2,
+   "startGMT": 1741045440000
+  }
+ ],
+ "wellnessEpochSPO2DataDTOList": [
+  {
+   "epochTimestamp": "2025-03-03T23:22:00.0",
+   "epochDuration": 60,
+   "spo2Reading": 96,
+   "readingConfidence": 20
+  },
+  {
+   "epochTimestamp": "2025-03-03T23:23:00.0",
+   "epochDuration": 60,
+   "spo2Reading": 97,
+   "readingConfidence": 20
+  },
+  {
+   "epochTimestamp": "2025-03-03T23:24:00.0",
+   "epochDuration": 60,
+   "spo2Reading": 96,
+   "readingConfidence": 20
+  },
+  {
+   "epochTimestamp": "2025-03-03T23:25:00.0",
+   "epochDuration": 60,
+   "spo2Reading": 93,
+   "readingConfidence": 20
+  },
+  {
+   "epochTimestamp": "2025-03-03T23:26:00.0",
+   "epochDuration": 60,
+   "spo2Reading": 95,
+   "readingConfidence": 20
+  }
+ ],
+ "bodyBatteryChange": 61
+}

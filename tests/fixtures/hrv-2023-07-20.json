@@ -1,0 +1,14 @@
+{
+ "hrvSummary": {
+  "calendarDate": "2023-07-20",
+  "weeklyAvg": 39,
+  "lastNightAvg": 42,
+  "baseline": {
+   "lowUpper": 36,
+   "balancedLow": 39,
+   "balancedUpper": 52,
+   "markerValue": 0.25
+  },
+  "status": "BALANCED"
+ }
+}

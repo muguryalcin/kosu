@@ -1,0 +1,50 @@
+[
+ {
+  "startGMT": "2025-03-03T23:00:00.0",
+  "endGMT": "2025-03-03T23:15:00.0",
+  "steps": 50,
+  "pushes": 0,
+  "primaryActivityLevel": "sedentary",
+  "activityLevelConstant": false
+ },
+ {
+  "startGMT": "2025-03-03T23:15:00.0",
+  "endGMT": "2025-03-03T23:30:00.0",
+  "steps": 15,
+  "pushes": 0,
+  "primaryActivityLevel": "sedentary",
+  "activityLevelConstant": false
+ },
+ {
+  "startGMT": "2025-03-03T23:30:00.0",
+  "endGMT": "2025-03-03T23:45:00.0",
+  "steps": 0,
+  "pushes": 0,
+  "primaryActivityLevel": "sedentary",
+  "activityLevelConstant": false
+ },
+ {
+  "startGMT": "2025-03-03T23:45:00.0",
+  "endGMT": "2025-03-04T00:00:00.0",
+  "steps": 0,
+  "pushes": 0,
+  "primaryActivityLevel": "sedentary",
+  "activityLevelConstant": false
+ },
+ {
+  "startGMT": "2025-03-04T00:00:00.0",
+  "endGMT": "2025-03-04T00:15:00.0",
+  "steps": 100,
+  "pushes": 0,
+  "primaryActivityLevel": "active",
+  "activityLevelConstant": false
+ },
+ {
+  "startGMT": "2025-03-04T00:15:00.0",
+  "endGMT": "2025-03-04T00:30:00.0",
+  "steps": 120,
+  "pushes": 0,
+  "primaryActivityLevel": "active",
+  "activityLevelConstant": false
+ }
+]

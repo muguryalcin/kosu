@@ -1,0 +1,16 @@
+{
+ "activityId": 1001,
+ "activityName": "Morning Trail Run",
+ "activityType": {
+  "typeKey": "trail_running"
+ },
+ "startTimeLocal": "2026-01-08 08:10:21",
+ "startTimeGMT": "2026-01-08 14:10:21",
+ "distance": 4261.18994140625,
+ "duration": 2223.326904296875,
+ "elevationGain": 151.0,
+ "averageHR": 142.0,
+ "maxHR": 162.0,
+ "activityTrainingLoad": 50.886444091796875,
+ "vO2MaxValue": 45.0
+}

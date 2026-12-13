@@ -1,0 +1,82 @@
+{
+ "_note": "HAND-BUILT, UNVERIFIED: no real get_activity_details response was available. Shape follows garminconnect's parse_activity_detail_metrics; the 4th row is deliberately shorter than the descriptor list.",
+ "activityId": 1001,
+ "metricDescriptors": [
+  {
+   "metricsIndex": 0,
+   "key": "sumDuration",
+   "unit": {
+    "key": "second"
+   }
+  },
+  {
+   "metricsIndex": 1,
+   "key": "directHeartRate",
+   "unit": {
+    "key": "bpm"
+   }
+  },
+  {
+   "metricsIndex": 2,
+   "key": "directSpeed",
+   "unit": {
+    "key": "mps"
+   }
+  },
+  {
+   "metricsIndex": 3,
+   "key": "directTimestamp",
+   "unit": {
+    "key": "gmt"
+   }
+  }
+ ],
+ "activityDetailMetrics": [
+  {
+   "metrics": [
+    0.0,
+    90,
+    2.5,
+    1767881421000
+   ]
+  },
+  {
+   "metrics": [
+    1.0,
+    100,
+    2.6,
+    1767881422000
+   ]
+  },
+  {
+   "metrics": [
+    2.0,
+    null,
+    2.7,
+    1767881423000
+   ]
+  },
+  {
+   "metrics": [
+    50.0,
+    120
+   ]
+  },
+  {
+   "metrics": [
+    100.0,
+    140,
+    3.0,
+    1767881521000
+   ]
+  },
+  {
+   "metrics": [
+    1300.0,
+    150,
+    null,
+    1767882721000
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "calendarDate": "2025-03-04",
+ "startTimestampGMT": "2025-03-03T23:00:00.0",
+ "endTimestampGMT": "2025-03-04T23:00:00.0",
+ "startTimestampLocal": "2025-03-04T00:00:00.0",
+ "endTimestampLocal": "2025-03-05T00:00:00.0",
+ "lowestRespirationValue": 10.0,
+ "highestRespirationValue": 19.0,
+ "avgWakingRespirationValue": 14.0,
+ "respirationValueDescriptorsDTOList": [
+  {
+   "index": 0,
+   "key": "timestamp"
+  },
+  {
+   "index": 1,
+   "key": "respiration"
+  }
+ ],
+ "respirationValuesArray": [
+  [
+   1741042920000,
+   12.0
+  ],
+  [
+   1741043040000,
+   13.0
+  ],
+  [
+   1741043160000,
+   14.0
+  ],
+  [
+   1741043280000,
+   16.0
+  ],
+  [
+   1741043400000,
+   11.0
+  ]
+ ],
+ "respirationVersion": 100
+}

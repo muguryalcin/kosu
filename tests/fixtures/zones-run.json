@@ -1,0 +1,27 @@
+[
+ {
+  "zoneNumber": 1,
+  "secsInZone": 210.4,
+  "zoneLowBoundary": 105
+ },
+ {
+  "zoneNumber": 2,
+  "secsInZone": 640.6,
+  "zoneLowBoundary": 124
+ },
+ {
+  "zoneNumber": 3,
+  "secsInZone": 1180.2,
+  "zoneLowBoundary": 143
+ },
+ {
+  "zoneNumber": 4,
+  "secsInZone": 402.8,
+  "zoneLowBoundary": 162
+ },
+ {
+  "zoneNumber": 5,
+  "secsInZone": 12.0,
+  "zoneLowBoundary": 181
+ }
+]
